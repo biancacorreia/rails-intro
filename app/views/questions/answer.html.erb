@@ -1,0 +1,15 @@
+<h1>Coach's Response</h1>
+
+<div>
+  <h2>Your Question:</h2>
+  <p><%= @question.present? ? @question : "You didn't ask anything!" %></p>
+</div>
+
+<div w-20>
+  <h2>Coach's Answer:</h2>
+  <p><%= @answer %></p>
+</div>
+
+<div>
+  <%= link_to "Ask Another Question", class: "button" %>
+</div>
